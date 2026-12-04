@@ -8,402 +8,52 @@
     "year": 2026,
     "period": null,
     "periodLabel": "Năm 2026",
-    "extractedAt": "2026-12-03T22:30:22Z"
+    "extractedAt": "2026-12-04T07:00:20Z"
   },
   "count": 14,
   "agenciesDetail": [
-    {
-      "departmentId": "019d2be3-6a85-74ec-a346-d06e915fa069",
-      "departmentName": "Sở Khoa học và Công nghệ - tỉnh Gia Lai",
-      "departmentCode": "H21.09",
-      "childGroup": "AGENCY",
-      "totalScore": 82.16,
-      "ratio": 95.53,
-      "scoreDelta": null,
-      "groupScores": {
-        "CKMB": 6.0,
-        "TDGQ": 20.0,
-        "ONLINE": 11.06,
-        "TTTT": 9.66,
-        "MDSH": 19.44,
-        "MDHL": 18.0
-      },
-      "componentIndicators": {
-        "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 1223,
-          "totalOnTime": 1223,
-          "totalCompleted": null,
-          "totalOverdue": 0,
-          "avgProcessingDays": 2.78,
-          "ratio": 100,
-          "score": 20.0,
-          "maxScore": 20,
-          "subMetrics": {
-            "onTimeRatio": 100.0,
-            "overdueRatio": 0.0
-          },
-          "metrics": [
-            {
-              "code": "ON_TIME_AHEAD_OF_SCHEDULE",
-              "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 1223,
-              "denominator": 1223,
-              "ratio": 100,
-              "score": 20,
-              "maxScore": 20,
-              "breakdown": {
-                "overdue": 0,
-                "completed": 1201
-              }
-            }
-          ]
-        },
-        "CKMB_CongKhaiMinhBach": {
-          "score": 6.0,
-          "maxScore": 6,
-          "ratio": 100,
-          "metrics": [
-            {
-              "code": "PUBLISH_ON_TIME",
-              "name": "Tỷ lệ TTHC công bố đúng hạn",
-              "numerator": null,
-              "denominator": null,
-              "ratio": null,
-              "score": null,
-              "maxScore": 6,
-              "applicable": false,
-              "dataQualityStatus": "LEVEL1_ONLY",
-              "dataQualityMessage": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
-            },
-            {
-              "code": "PUBLIC_UPDATE_ON_TIME",
-              "name": "Tỷ lệ TTHC cập nhật, công khai đúng hạn",
-              "numerator": null,
-              "denominator": null,
-              "ratio": null,
-              "score": null,
-              "maxScore": 4,
-              "applicable": false,
-              "dataQualityStatus": "LEVEL1_ONLY",
-              "dataQualityMessage": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
-            },
-            {
-              "code": "PUBLIC_CONTENT_FULL",
-              "name": "Tỷ lệ TTHC công khai đầy đủ nội dung",
-              "numerator": null,
-              "denominator": null,
-              "ratio": null,
-              "score": null,
-              "maxScore": 2,
-              "applicable": false,
-              "dataQualityStatus": "LEVEL1_ONLY",
-              "dataQualityMessage": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
-            },
-            {
-              "code": "DOSSIER_SYNC",
-              "name": "Tỷ lệ hồ sơ đồng bộ lên Cổng DVCQG",
-              "numerator": 1225,
-              "denominator": 1225,
-              "ratio": 100,
-              "score": 6,
-              "maxScore": 6,
-              "applicable": true,
-              "dataQualityStatus": "NO_NATIONAL_REPORT_DATA",
-              "dataQualityMessage": "Chưa có dữ liệu từ hệ thống báo cáo Quốc gia",
-              "breakdown": {
-                "excludedLate": 0,
-                "notSynced": 0
-              }
-            }
-          ]
-        },
-        "MDSH_SoHoaHoSo": {
-          "score": 19.44,
-          "maxScore": 22,
-          "ratio": 88.36,
-          "resultDigitizedDossiers": 1163,
-          "digitizedDossiers": 1201,
-          "reusedDataDossiers": 957,
-          "syncedStorageDossiers": 518,
-          "citizenConnectedDossiers": 1223,
-          "metrics": [
-            {
-              "code": "ORIGINAL_RESULT_AVAILABLE",
-              "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 1163,
-              "denominator": 1201,
-              "ratio": 96.84,
-              "score": 5.81,
-              "maxScore": 6
-            },
-            {
-              "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
-              "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 1201,
-              "denominator": 1201,
-              "ratio": 100,
-              "score": 4,
-              "maxScore": 4
-            },
-            {
-              "code": "REUSED_DIGITIZED_DATA",
-              "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 957,
-              "denominator": 1223,
-              "ratio": 78.25,
-              "score": 1.96,
-              "maxScore": 2
-            },
-            {
-              "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
-              "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 518,
-              "denominator": 1223,
-              "ratio": 42.35,
-              "score": 1.69,
-              "maxScore": 4
-            },
-            {
-              "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
-              "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 1223,
-              "denominator": 1223,
-              "ratio": 100,
-              "score": 2,
-              "maxScore": 2
-            },
-            {
-              "code": "CITIZEN_DATA_CONNECTED_FORMALITY",
-              "name": "Tỷ lệ TTHC triển khai kết nối, chia sẻ dữ liệu dân cư phục vụ GQ TTHC",
-              "numerator": 98,
-              "denominator": 99,
-              "ratio": 98.99,
-              "score": 1.98,
-              "maxScore": 2
-            },
-            {
-              "code": "ELECTRONIC_CERTIFIED_COPY",
-              "name": "Tỷ lệ cung cấp dịch vụ chứng thực bản sao điện tử từ bản chính",
-              "numerator": null,
-              "denominator": null,
-              "ratio": 100,
-              "score": 2,
-              "maxScore": 2
-            }
-          ]
-        },
-        "ONLINE_DichVuTrucTuyen": {
-          "score": 11.06,
-          "maxScore": 12,
-          "totalScore": 11.06,
-          "totalMaxScore": 12,
-          "ratio": 92.17,
-          "authorityCount": 0,
-          "partialCount": 0,
-          "fullCount": 0,
-          "onlineDossierCount": 208,
-          "onlineServiceTotal": 272,
-          "channelOnlineSum": 1223,
-          "channelDirectSum": 0,
-          "channelPostalSum": 0,
-          "channelTotalSum": 1223,
-          "onlineOnTimeSum": 1223,
-          "onlineOverdueSum": 0,
-          "subMetrics": {
-            "formalityOnlineProvisionRatio": null,
-            "onlineServiceHasDossierRatio": 76.47,
-            "dossierOnlineChannelRatio": 100.0,
-            "onlineDossierOnTimeRatio": 100.0
-          },
-          "metrics": [
-            {
-              "code": "FORMALITY_ONLINE_PROVISION",
-              "name": "Tỷ lệ TTHC cung cấp dịch vụ công trực tuyến",
-              "numerator": 0,
-              "denominator": 0,
-              "ratio": 100,
-              "score": 2,
-              "maxScore": 2,
-              "breakdown": {
-                "partial": 0,
-                "full": 0
-              }
-            },
-            {
-              "code": "ONLINE_SERVICE_HAS_DOSSIER",
-              "name": "Tỷ lệ dịch vụ công trực tuyến có phát sinh hồ sơ trực tuyến",
-              "numerator": 208,
-              "denominator": 272,
-              "ratio": 76.47,
-              "score": 3.06,
-              "maxScore": 4
-            },
-            {
-              "code": "DOSSIER_ONLINE_CHANNEL",
-              "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 1223,
-              "denominator": 1223,
-              "ratio": 100,
-              "score": 6,
-              "maxScore": 6,
-              "breakdown": {
-                "direct": 0,
-                "postal": 0
-              }
-            },
-            {
-              "code": "ONLINE_DOSSIER_RESULT",
-              "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 1223,
-              "denominator": 1223,
-              "ratio": 100,
-              "score": null,
-              "maxScore": 0,
-              "breakdown": {
-                "onTime": 1223,
-                "overdue": 0
-              }
-            }
-          ]
-        },
-        "TTTT_ThanhToanTrucTuyen": {
-          "score": 9.66,
-          "maxScore": 10,
-          "ratio": 96.6,
-          "totalDossierOnlinePaymentSuccess": 101,
-          "totalDossierFinancialObligation": 107,
-          "totalDossierOnlineFormalityPaymentSuccess": 36,
-          "totalFeeDossierFormalityDistinct": 39,
-          "totalFeeDossierFormality": 36,
-          "totalFeeFormality": 39,
-          "subMetrics": {
-            "paymentDossierRatio": 94.39,
-            "paymentFormalityTransactionRatio": 92.31,
-            "paymentFormalityConfigRatio": 92.31
-          },
-          "metrics": [
-            {
-              "code": "DOSSIER_ONLINE_PAYMENT",
-              "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
-              "numerator": 101,
-              "denominator": 107,
-              "ratio": 94.39,
-              "score": 5.66,
-              "maxScore": 6
-            },
-            {
-              "code": "FORMALITY_ONLINE_PAYMENT",
-              "name": "Tỷ lệ thủ tục hành chính có phát sinh thanh toán trực tuyến",
-              "numerator": 36,
-              "denominator": 39,
-              "ratio": 92.31,
-              "score": 2,
-              "maxScore": 2
-            },
-            {
-              "code": "FORMALITY_FEE_DOSSIER",
-              "name": "Tỷ lệ thủ tục hành chính có hồ sơ phát sinh nghĩa vụ tài chính",
-              "numerator": 36,
-              "denominator": 39,
-              "ratio": 92.31,
-              "score": 2,
-              "maxScore": 2
-            }
-          ]
-        },
-        "MDHL_MucDoHaiLong": {
-          "score": 18.0,
-          "maxScore": 18,
-          "ratio": 100,
-          "totalPetitions": 0,
-          "classifiedPetitions": 0,
-          "totalDossiers": 1223,
-          "averageScore": null,
-          "metrics": [
-            {
-              "code": "PETITION_CLASSIFICATION_TTHC",
-              "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
-              "numerator": 0,
-              "denominator": 0,
-              "ratio": 100,
-              "score": null,
-              "maxScore": 0
-            },
-            {
-              "code": "DOSSIER_RECEIVING_SATISFACTION",
-              "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 1223,
-              "denominator": 1223,
-              "ratio": 100,
-              "score": 6,
-              "maxScore": 6
-            },
-            {
-              "code": "PETITION_PROCESSING_ON_TIME",
-              "name": "Tỷ lệ PAKN xử lý đúng hạn",
-              "numerator": 0,
-              "denominator": 0,
-              "ratio": 100,
-              "score": 6,
-              "maxScore": 6
-            },
-            {
-              "code": "PETITION_HANDLING_SATISFACTION",
-              "name": "Tỷ lệ hài lòng trong xử lý PAKN",
-              "numerator": 0,
-              "denominator": 0,
-              "ratio": 100,
-              "score": 6,
-              "maxScore": 6
-            }
-          ]
-        }
-      },
-      "rank": 1,
-      "groupRank": 1
-    },
     {
       "departmentId": "019d2be3-6a85-74ec-a347-7c7ff203c70e",
       "departmentName": "Sở Y tế - tỉnh Gia Lai",
       "departmentCode": "H21.19",
       "childGroup": "AGENCY",
-      "totalScore": 82.1,
-      "ratio": 95.47,
+      "totalScore": 82.37,
+      "ratio": 95.78,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 19.9,
         "ONLINE": 11.46,
-        "TTTT": 9.62,
-        "MDSH": 19.67,
+        "TTTT": 9.63,
+        "MDSH": 19.93,
         "MDHL": 17.45
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 3078,
-          "totalOnTime": 3063,
+          "totalReceived": 3100,
+          "totalOnTime": 3084,
           "totalCompleted": null,
-          "totalOverdue": 15,
+          "totalOverdue": 16,
           "avgProcessingDays": 9.25,
-          "ratio": 99.51,
+          "ratio": 99.48,
           "score": 19.9,
           "maxScore": 20,
           "subMetrics": {
-            "onTimeRatio": 99.51,
-            "overdueRatio": 0.49
+            "onTimeRatio": 99.48,
+            "overdueRatio": 0.52
           },
           "metrics": [
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 3063,
-              "denominator": 3078,
-              "ratio": 99.51,
+              "numerator": 3084,
+              "denominator": 3100,
+              "ratio": 99.48,
               "score": 19.9,
               "maxScore": 20,
               "breakdown": {
-                "overdue": 15,
-                "completed": 2806
+                "overdue": 16,
+                "completed": 2820
               }
             }
           ]
@@ -468,29 +118,29 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 19.67,
+          "score": 19.93,
           "maxScore": 22,
-          "ratio": 89.41,
-          "resultDigitizedDossiers": 2688,
-          "digitizedDossiers": 2806,
-          "reusedDataDossiers": 3078,
-          "syncedStorageDossiers": 1548,
-          "citizenConnectedDossiers": 3078,
+          "ratio": 90.59,
+          "resultDigitizedDossiers": 2713,
+          "digitizedDossiers": 2820,
+          "reusedDataDossiers": 3100,
+          "syncedStorageDossiers": 1744,
+          "citizenConnectedDossiers": 3100,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 2688,
-              "denominator": 2806,
-              "ratio": 95.79,
-              "score": 5.75,
+              "numerator": 2713,
+              "denominator": 2820,
+              "ratio": 96.21,
+              "score": 5.77,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 2806,
-              "denominator": 2806,
+              "numerator": 2820,
+              "denominator": 2820,
               "ratio": 100,
               "score": 4,
               "maxScore": 4
@@ -498,8 +148,8 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 3078,
-              "denominator": 3078,
+              "numerator": 3100,
+              "denominator": 3100,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -507,17 +157,17 @@
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 1548,
-              "denominator": 3078,
-              "ratio": 50.29,
-              "score": 2.01,
+              "numerator": 1744,
+              "denominator": 3100,
+              "ratio": 56.26,
+              "score": 2.25,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 3078,
-              "denominator": 3078,
+              "numerator": 3100,
+              "denominator": 3100,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -553,17 +203,17 @@
           "fullCount": 0,
           "onlineDossierCount": 123,
           "onlineServiceTotal": 142,
-          "channelOnlineSum": 3078,
+          "channelOnlineSum": 3100,
           "channelDirectSum": 0,
           "channelPostalSum": 0,
-          "channelTotalSum": 3078,
-          "onlineOnTimeSum": 3063,
-          "onlineOverdueSum": 15,
+          "channelTotalSum": 3100,
+          "onlineOnTimeSum": 3084,
+          "onlineOverdueSum": 16,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
             "onlineServiceHasDossierRatio": 86.62,
             "dossierOnlineChannelRatio": 100.0,
-            "onlineDossierOnTimeRatio": 99.51
+            "onlineDossierOnTimeRatio": 99.48
           },
           "metrics": [
             {
@@ -591,8 +241,8 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 3078,
-              "denominator": 3078,
+              "numerator": 3100,
+              "denominator": 3100,
               "ratio": 100,
               "score": 6,
               "maxScore": 6,
@@ -604,30 +254,30 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 3063,
-              "denominator": 3078,
-              "ratio": 99.51,
+              "numerator": 3084,
+              "denominator": 3100,
+              "ratio": 99.48,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 3063,
-                "overdue": 15
+                "onTime": 3084,
+                "overdue": 16
               }
             }
           ]
         },
         "TTTT_ThanhToanTrucTuyen": {
-          "score": 9.62,
+          "score": 9.63,
           "maxScore": 10,
-          "ratio": 96.2,
-          "totalDossierOnlinePaymentSuccess": 1860,
-          "totalDossierFinancialObligation": 1985,
+          "ratio": 96.3,
+          "totalDossierOnlinePaymentSuccess": 1879,
+          "totalDossierFinancialObligation": 2003,
           "totalDossierOnlineFormalityPaymentSuccess": 53,
           "totalFeeDossierFormalityDistinct": 64,
           "totalFeeDossierFormality": 53,
           "totalFeeFormality": 64,
           "subMetrics": {
-            "paymentDossierRatio": 93.7,
+            "paymentDossierRatio": 93.81,
             "paymentFormalityTransactionRatio": 82.81,
             "paymentFormalityConfigRatio": 82.81
           },
@@ -635,10 +285,10 @@
             {
               "code": "DOSSIER_ONLINE_PAYMENT",
               "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
-              "numerator": 1860,
-              "denominator": 1985,
-              "ratio": 93.7,
-              "score": 5.62,
+              "numerator": 1879,
+              "denominator": 2003,
+              "ratio": 93.81,
+              "score": 5.63,
               "maxScore": 6
             },
             {
@@ -667,7 +317,7 @@
           "ratio": 96.94,
           "totalPetitions": 11,
           "classifiedPetitions": 11,
-          "totalDossiers": 3078,
+          "totalDossiers": 3100,
           "averageScore": null,
           "metrics": [
             {
@@ -682,9 +332,9 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 3058,
-              "denominator": 3078,
-              "ratio": 99.35,
+              "numerator": 3079,
+              "denominator": 3100,
+              "ratio": 99.32,
               "score": 6,
               "maxScore": 6
             },
@@ -704,6 +354,356 @@
               "denominator": 11,
               "ratio": 90.91,
               "score": 5.45,
+              "maxScore": 6
+            }
+          ]
+        }
+      },
+      "rank": 1,
+      "groupRank": 1
+    },
+    {
+      "departmentId": "019d2be3-6a85-74ec-a346-d06e915fa069",
+      "departmentName": "Sở Khoa học và Công nghệ - tỉnh Gia Lai",
+      "departmentCode": "H21.09",
+      "childGroup": "AGENCY",
+      "totalScore": 82.18,
+      "ratio": 95.56,
+      "scoreDelta": null,
+      "groupScores": {
+        "CKMB": 6.0,
+        "TDGQ": 20.0,
+        "ONLINE": 11.06,
+        "TTTT": 9.66,
+        "MDSH": 19.46,
+        "MDHL": 18.0
+      },
+      "componentIndicators": {
+        "TDGQ_TienDoGiaiQuyet": {
+          "totalReceived": 1225,
+          "totalOnTime": 1225,
+          "totalCompleted": null,
+          "totalOverdue": 0,
+          "avgProcessingDays": 2.78,
+          "ratio": 100,
+          "score": 20.0,
+          "maxScore": 20,
+          "subMetrics": {
+            "onTimeRatio": 100.0,
+            "overdueRatio": 0.0
+          },
+          "metrics": [
+            {
+              "code": "ON_TIME_AHEAD_OF_SCHEDULE",
+              "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
+              "numerator": 1225,
+              "denominator": 1225,
+              "ratio": 100,
+              "score": 20,
+              "maxScore": 20,
+              "breakdown": {
+                "overdue": 0,
+                "completed": 1202
+              }
+            }
+          ]
+        },
+        "CKMB_CongKhaiMinhBach": {
+          "score": 6.0,
+          "maxScore": 6,
+          "ratio": 100,
+          "metrics": [
+            {
+              "code": "PUBLISH_ON_TIME",
+              "name": "Tỷ lệ TTHC công bố đúng hạn",
+              "numerator": null,
+              "denominator": null,
+              "ratio": null,
+              "score": null,
+              "maxScore": 6,
+              "applicable": false,
+              "dataQualityStatus": "LEVEL1_ONLY",
+              "dataQualityMessage": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
+            },
+            {
+              "code": "PUBLIC_UPDATE_ON_TIME",
+              "name": "Tỷ lệ TTHC cập nhật, công khai đúng hạn",
+              "numerator": null,
+              "denominator": null,
+              "ratio": null,
+              "score": null,
+              "maxScore": 4,
+              "applicable": false,
+              "dataQualityStatus": "LEVEL1_ONLY",
+              "dataQualityMessage": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
+            },
+            {
+              "code": "PUBLIC_CONTENT_FULL",
+              "name": "Tỷ lệ TTHC công khai đầy đủ nội dung",
+              "numerator": null,
+              "denominator": null,
+              "ratio": null,
+              "score": null,
+              "maxScore": 2,
+              "applicable": false,
+              "dataQualityStatus": "LEVEL1_ONLY",
+              "dataQualityMessage": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
+            },
+            {
+              "code": "DOSSIER_SYNC",
+              "name": "Tỷ lệ hồ sơ đồng bộ lên Cổng DVCQG",
+              "numerator": 1225,
+              "denominator": 1225,
+              "ratio": 100,
+              "score": 6,
+              "maxScore": 6,
+              "applicable": true,
+              "dataQualityStatus": "NO_NATIONAL_REPORT_DATA",
+              "dataQualityMessage": "Chưa có dữ liệu từ hệ thống báo cáo Quốc gia",
+              "breakdown": {
+                "excludedLate": 0,
+                "notSynced": 0
+              }
+            }
+          ]
+        },
+        "MDSH_SoHoaHoSo": {
+          "score": 19.46,
+          "maxScore": 22,
+          "ratio": 88.45,
+          "resultDigitizedDossiers": 1166,
+          "digitizedDossiers": 1202,
+          "reusedDataDossiers": 959,
+          "syncedStorageDossiers": 520,
+          "citizenConnectedDossiers": 1225,
+          "metrics": [
+            {
+              "code": "ORIGINAL_RESULT_AVAILABLE",
+              "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
+              "numerator": 1166,
+              "denominator": 1202,
+              "ratio": 97,
+              "score": 5.82,
+              "maxScore": 6
+            },
+            {
+              "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
+              "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
+              "numerator": 1202,
+              "denominator": 1202,
+              "ratio": 100,
+              "score": 4,
+              "maxScore": 4
+            },
+            {
+              "code": "REUSED_DIGITIZED_DATA",
+              "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
+              "numerator": 959,
+              "denominator": 1225,
+              "ratio": 78.29,
+              "score": 1.96,
+              "maxScore": 2
+            },
+            {
+              "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
+              "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
+              "numerator": 520,
+              "denominator": 1225,
+              "ratio": 42.45,
+              "score": 1.7,
+              "maxScore": 4
+            },
+            {
+              "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
+              "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
+              "numerator": 1225,
+              "denominator": 1225,
+              "ratio": 100,
+              "score": 2,
+              "maxScore": 2
+            },
+            {
+              "code": "CITIZEN_DATA_CONNECTED_FORMALITY",
+              "name": "Tỷ lệ TTHC triển khai kết nối, chia sẻ dữ liệu dân cư phục vụ GQ TTHC",
+              "numerator": 98,
+              "denominator": 99,
+              "ratio": 98.99,
+              "score": 1.98,
+              "maxScore": 2
+            },
+            {
+              "code": "ELECTRONIC_CERTIFIED_COPY",
+              "name": "Tỷ lệ cung cấp dịch vụ chứng thực bản sao điện tử từ bản chính",
+              "numerator": null,
+              "denominator": null,
+              "ratio": 100,
+              "score": 2,
+              "maxScore": 2
+            }
+          ]
+        },
+        "ONLINE_DichVuTrucTuyen": {
+          "score": 11.06,
+          "maxScore": 12,
+          "totalScore": 11.06,
+          "totalMaxScore": 12,
+          "ratio": 92.17,
+          "authorityCount": 0,
+          "partialCount": 0,
+          "fullCount": 0,
+          "onlineDossierCount": 208,
+          "onlineServiceTotal": 272,
+          "channelOnlineSum": 1225,
+          "channelDirectSum": 0,
+          "channelPostalSum": 0,
+          "channelTotalSum": 1225,
+          "onlineOnTimeSum": 1225,
+          "onlineOverdueSum": 0,
+          "subMetrics": {
+            "formalityOnlineProvisionRatio": null,
+            "onlineServiceHasDossierRatio": 76.47,
+            "dossierOnlineChannelRatio": 100.0,
+            "onlineDossierOnTimeRatio": 100.0
+          },
+          "metrics": [
+            {
+              "code": "FORMALITY_ONLINE_PROVISION",
+              "name": "Tỷ lệ TTHC cung cấp dịch vụ công trực tuyến",
+              "numerator": 0,
+              "denominator": 0,
+              "ratio": 100,
+              "score": 2,
+              "maxScore": 2,
+              "breakdown": {
+                "partial": 0,
+                "full": 0
+              }
+            },
+            {
+              "code": "ONLINE_SERVICE_HAS_DOSSIER",
+              "name": "Tỷ lệ dịch vụ công trực tuyến có phát sinh hồ sơ trực tuyến",
+              "numerator": 208,
+              "denominator": 272,
+              "ratio": 76.47,
+              "score": 3.06,
+              "maxScore": 4
+            },
+            {
+              "code": "DOSSIER_ONLINE_CHANNEL",
+              "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
+              "numerator": 1225,
+              "denominator": 1225,
+              "ratio": 100,
+              "score": 6,
+              "maxScore": 6,
+              "breakdown": {
+                "direct": 0,
+                "postal": 0
+              }
+            },
+            {
+              "code": "ONLINE_DOSSIER_RESULT",
+              "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
+              "numerator": 1225,
+              "denominator": 1225,
+              "ratio": 100,
+              "score": null,
+              "maxScore": 0,
+              "breakdown": {
+                "onTime": 1225,
+                "overdue": 0
+              }
+            }
+          ]
+        },
+        "TTTT_ThanhToanTrucTuyen": {
+          "score": 9.66,
+          "maxScore": 10,
+          "ratio": 96.6,
+          "totalDossierOnlinePaymentSuccess": 101,
+          "totalDossierFinancialObligation": 107,
+          "totalDossierOnlineFormalityPaymentSuccess": 36,
+          "totalFeeDossierFormalityDistinct": 39,
+          "totalFeeDossierFormality": 36,
+          "totalFeeFormality": 39,
+          "subMetrics": {
+            "paymentDossierRatio": 94.39,
+            "paymentFormalityTransactionRatio": 92.31,
+            "paymentFormalityConfigRatio": 92.31
+          },
+          "metrics": [
+            {
+              "code": "DOSSIER_ONLINE_PAYMENT",
+              "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
+              "numerator": 101,
+              "denominator": 107,
+              "ratio": 94.39,
+              "score": 5.66,
+              "maxScore": 6
+            },
+            {
+              "code": "FORMALITY_ONLINE_PAYMENT",
+              "name": "Tỷ lệ thủ tục hành chính có phát sinh thanh toán trực tuyến",
+              "numerator": 36,
+              "denominator": 39,
+              "ratio": 92.31,
+              "score": 2,
+              "maxScore": 2
+            },
+            {
+              "code": "FORMALITY_FEE_DOSSIER",
+              "name": "Tỷ lệ thủ tục hành chính có hồ sơ phát sinh nghĩa vụ tài chính",
+              "numerator": 36,
+              "denominator": 39,
+              "ratio": 92.31,
+              "score": 2,
+              "maxScore": 2
+            }
+          ]
+        },
+        "MDHL_MucDoHaiLong": {
+          "score": 18.0,
+          "maxScore": 18,
+          "ratio": 100,
+          "totalPetitions": 0,
+          "classifiedPetitions": 0,
+          "totalDossiers": 1225,
+          "averageScore": null,
+          "metrics": [
+            {
+              "code": "PETITION_CLASSIFICATION_TTHC",
+              "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
+              "numerator": 0,
+              "denominator": 0,
+              "ratio": 100,
+              "score": null,
+              "maxScore": 0
+            },
+            {
+              "code": "DOSSIER_RECEIVING_SATISFACTION",
+              "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
+              "numerator": 1225,
+              "denominator": 1225,
+              "ratio": 100,
+              "score": 6,
+              "maxScore": 6
+            },
+            {
+              "code": "PETITION_PROCESSING_ON_TIME",
+              "name": "Tỷ lệ PAKN xử lý đúng hạn",
+              "numerator": 0,
+              "denominator": 0,
+              "ratio": 100,
+              "score": 6,
+              "maxScore": 6
+            },
+            {
+              "code": "PETITION_HANDLING_SATISFACTION",
+              "name": "Tỷ lệ hài lòng trong xử lý PAKN",
+              "numerator": 0,
+              "denominator": 0,
+              "ratio": 100,
+              "score": 6,
               "maxScore": 6
             }
           ]
@@ -1059,7 +1059,7 @@
           ]
         }
       },
-      "rank": 3,
+      "rank": 4,
       "groupRank": 3
     },
     {
@@ -1067,21 +1067,21 @@
       "departmentName": "Sở Tư pháp - tỉnh Gia Lai",
       "departmentCode": "H21.16",
       "childGroup": "AGENCY",
-      "totalScore": 81.32,
-      "ratio": 94.56,
+      "totalScore": 81.31,
+      "ratio": 94.55,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 19.93,
         "ONLINE": 10.7,
-        "TTTT": 8.66,
-        "MDSH": 20.03,
+        "TTTT": 8.64,
+        "MDSH": 20.04,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 548,
-          "totalOnTime": 546,
+          "totalReceived": 549,
+          "totalOnTime": 547,
           "totalCompleted": null,
           "totalOverdue": 2,
           "avgProcessingDays": 1.64,
@@ -1096,8 +1096,8 @@
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 546,
-              "denominator": 548,
+              "numerator": 547,
+              "denominator": 549,
               "ratio": 99.64,
               "score": 19.93,
               "maxScore": 20,
@@ -1168,14 +1168,14 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 20.03,
+          "score": 20.04,
           "maxScore": 22,
-          "ratio": 91.05,
+          "ratio": 91.09,
           "resultDigitizedDossiers": 413,
           "digitizedDossiers": 435,
-          "reusedDataDossiers": 499,
-          "syncedStorageDossiers": 343,
-          "citizenConnectedDossiers": 546,
+          "reusedDataDossiers": 500,
+          "syncedStorageDossiers": 344,
+          "citizenConnectedDossiers": 547,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
@@ -1198,26 +1198,26 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 499,
-              "denominator": 548,
-              "ratio": 91.06,
+              "numerator": 500,
+              "denominator": 549,
+              "ratio": 91.07,
               "score": 2,
               "maxScore": 2
             },
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 343,
-              "denominator": 548,
-              "ratio": 62.59,
-              "score": 2.5,
+              "numerator": 344,
+              "denominator": 549,
+              "ratio": 62.66,
+              "score": 2.51,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 546,
-              "denominator": 548,
+              "numerator": 547,
+              "denominator": 549,
               "ratio": 99.64,
               "score": 1.99,
               "maxScore": 2
@@ -1253,11 +1253,11 @@
           "fullCount": 0,
           "onlineDossierCount": 100,
           "onlineServiceTotal": 148,
-          "channelOnlineSum": 546,
+          "channelOnlineSum": 547,
           "channelDirectSum": 2,
           "channelPostalSum": 0,
-          "channelTotalSum": 548,
-          "onlineOnTimeSum": 544,
+          "channelTotalSum": 549,
+          "onlineOnTimeSum": 545,
           "onlineOverdueSum": 2,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
@@ -1291,8 +1291,8 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 546,
-              "denominator": 548,
+              "numerator": 547,
+              "denominator": 549,
               "ratio": 99.64,
               "score": 6,
               "maxScore": 6,
@@ -1304,30 +1304,30 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 544,
-              "denominator": 546,
+              "numerator": 545,
+              "denominator": 547,
               "ratio": 99.63,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 544,
+                "onTime": 545,
                 "overdue": 2
               }
             }
           ]
         },
         "TTTT_ThanhToanTrucTuyen": {
-          "score": 8.66,
+          "score": 8.64,
           "maxScore": 10,
-          "ratio": 86.6,
+          "ratio": 86.4,
           "totalDossierOnlinePaymentSuccess": 250,
-          "totalDossierFinancialObligation": 285,
+          "totalDossierFinancialObligation": 286,
           "totalDossierOnlineFormalityPaymentSuccess": 26,
           "totalFeeDossierFormalityDistinct": 39,
           "totalFeeDossierFormality": 27,
           "totalFeeFormality": 39,
           "subMetrics": {
-            "paymentDossierRatio": 87.72,
+            "paymentDossierRatio": 87.41,
             "paymentFormalityTransactionRatio": 66.67,
             "paymentFormalityConfigRatio": 69.23
           },
@@ -1336,9 +1336,9 @@
               "code": "DOSSIER_ONLINE_PAYMENT",
               "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
               "numerator": 250,
-              "denominator": 285,
-              "ratio": 87.72,
-              "score": 5.26,
+              "denominator": 286,
+              "ratio": 87.41,
+              "score": 5.24,
               "maxScore": 6
             },
             {
@@ -1367,7 +1367,7 @@
           "ratio": 100,
           "totalPetitions": 4,
           "classifiedPetitions": 4,
-          "totalDossiers": 548,
+          "totalDossiers": 549,
           "averageScore": null,
           "metrics": [
             {
@@ -1382,8 +1382,8 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 546,
-              "denominator": 548,
+              "numerator": 547,
+              "denominator": 549,
               "ratio": 99.64,
               "score": 6,
               "maxScore": 6
@@ -1417,43 +1417,43 @@
       "departmentName": "Sở Công Thương - tỉnh Gia Lai",
       "departmentCode": "H21.05",
       "childGroup": "AGENCY",
-      "totalScore": 81.12,
-      "ratio": 94.33,
+      "totalScore": 81.21,
+      "ratio": 94.43,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 19.71,
         "ONLINE": 10.02,
         "TTTT": 10.0,
-        "MDSH": 19.39,
+        "MDSH": 19.48,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 750,
-          "totalOnTime": 739,
+          "totalReceived": 764,
+          "totalOnTime": 753,
           "totalCompleted": null,
           "totalOverdue": 11,
-          "avgProcessingDays": 6.03,
-          "ratio": 98.53,
+          "avgProcessingDays": 6.06,
+          "ratio": 98.56,
           "score": 19.71,
           "maxScore": 20,
           "subMetrics": {
-            "onTimeRatio": 98.53,
-            "overdueRatio": 1.47
+            "onTimeRatio": 98.56,
+            "overdueRatio": 1.44
           },
           "metrics": [
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 739,
-              "denominator": 750,
-              "ratio": 98.53,
+              "numerator": 753,
+              "denominator": 764,
+              "ratio": 98.56,
               "score": 19.71,
               "maxScore": 20,
               "breakdown": {
                 "overdue": 11,
-                "completed": 609
+                "completed": 611
               }
             }
           ]
@@ -1518,29 +1518,29 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 19.39,
+          "score": 19.48,
           "maxScore": 22,
-          "ratio": 88.14,
-          "resultDigitizedDossiers": 534,
-          "digitizedDossiers": 609,
-          "reusedDataDossiers": 663,
-          "syncedStorageDossiers": 417,
-          "citizenConnectedDossiers": 750,
+          "ratio": 88.55,
+          "resultDigitizedDossiers": 541,
+          "digitizedDossiers": 611,
+          "reusedDataDossiers": 677,
+          "syncedStorageDossiers": 431,
+          "citizenConnectedDossiers": 764,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 534,
-              "denominator": 609,
-              "ratio": 87.68,
-              "score": 5.26,
+              "numerator": 541,
+              "denominator": 611,
+              "ratio": 88.54,
+              "score": 5.31,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 609,
-              "denominator": 609,
+              "numerator": 611,
+              "denominator": 611,
               "ratio": 100,
               "score": 4,
               "maxScore": 4
@@ -1548,26 +1548,26 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 663,
-              "denominator": 750,
-              "ratio": 88.4,
+              "numerator": 677,
+              "denominator": 764,
+              "ratio": 88.61,
               "score": 2,
               "maxScore": 2
             },
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 417,
-              "denominator": 750,
-              "ratio": 55.6,
-              "score": 2.22,
+              "numerator": 431,
+              "denominator": 764,
+              "ratio": 56.41,
+              "score": 2.26,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 750,
-              "denominator": 750,
+              "numerator": 764,
+              "denominator": 764,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -1603,17 +1603,17 @@
           "fullCount": 0,
           "onlineDossierCount": 159,
           "onlineServiceTotal": 315,
-          "channelOnlineSum": 750,
+          "channelOnlineSum": 764,
           "channelDirectSum": 0,
           "channelPostalSum": 0,
-          "channelTotalSum": 750,
-          "onlineOnTimeSum": 739,
+          "channelTotalSum": 764,
+          "onlineOnTimeSum": 753,
           "onlineOverdueSum": 11,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
             "onlineServiceHasDossierRatio": 50.48,
             "dossierOnlineChannelRatio": 100.0,
-            "onlineDossierOnTimeRatio": 98.53
+            "onlineDossierOnTimeRatio": 98.56
           },
           "metrics": [
             {
@@ -1641,8 +1641,8 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 750,
-              "denominator": 750,
+              "numerator": 764,
+              "denominator": 764,
               "ratio": 100,
               "score": 6,
               "maxScore": 6,
@@ -1654,13 +1654,13 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 739,
-              "denominator": 750,
-              "ratio": 98.53,
+              "numerator": 753,
+              "denominator": 764,
+              "ratio": 98.56,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 739,
+                "onTime": 753,
                 "overdue": 11
               }
             }
@@ -1717,7 +1717,7 @@
           "ratio": 100,
           "totalPetitions": 1,
           "classifiedPetitions": 1,
-          "totalDossiers": 750,
+          "totalDossiers": 764,
           "averageScore": null,
           "metrics": [
             {
@@ -1732,9 +1732,9 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 739,
-              "denominator": 750,
-              "ratio": 98.53,
+              "numerator": 753,
+              "denominator": 764,
+              "ratio": 98.56,
               "score": 6,
               "maxScore": 6
             },
@@ -1780,11 +1780,11 @@
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 1122,
-          "totalOnTime": 1121,
+          "totalReceived": 1128,
+          "totalOnTime": 1127,
           "totalCompleted": null,
           "totalOverdue": 1,
-          "avgProcessingDays": 1.59,
+          "avgProcessingDays": 1.58,
           "ratio": 99.91,
           "score": 19.98,
           "maxScore": 20,
@@ -1796,14 +1796,14 @@
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 1121,
-              "denominator": 1122,
+              "numerator": 1127,
+              "denominator": 1128,
               "ratio": 99.91,
               "score": 19.98,
               "maxScore": 20,
               "breakdown": {
                 "overdue": 1,
-                "completed": 1101
+                "completed": 1105
               }
             }
           ]
@@ -1871,26 +1871,26 @@
           "score": 20.45,
           "maxScore": 22,
           "ratio": 92.95,
-          "resultDigitizedDossiers": 1091,
-          "digitizedDossiers": 1101,
-          "reusedDataDossiers": 1122,
-          "syncedStorageDossiers": 776,
-          "citizenConnectedDossiers": 1122,
+          "resultDigitizedDossiers": 1096,
+          "digitizedDossiers": 1105,
+          "reusedDataDossiers": 1128,
+          "syncedStorageDossiers": 782,
+          "citizenConnectedDossiers": 1128,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 1091,
-              "denominator": 1101,
-              "ratio": 99.09,
+              "numerator": 1096,
+              "denominator": 1105,
+              "ratio": 99.19,
               "score": 5.95,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 1101,
-              "denominator": 1101,
+              "numerator": 1105,
+              "denominator": 1105,
               "ratio": 100,
               "score": 4,
               "maxScore": 4
@@ -1898,8 +1898,8 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 1122,
-              "denominator": 1122,
+              "numerator": 1128,
+              "denominator": 1128,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -1907,17 +1907,17 @@
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 776,
-              "denominator": 1122,
-              "ratio": 69.16,
+              "numerator": 782,
+              "denominator": 1128,
+              "ratio": 69.33,
               "score": 2.77,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 1122,
-              "denominator": 1122,
+              "numerator": 1128,
+              "denominator": 1128,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -1953,11 +1953,11 @@
           "fullCount": 0,
           "onlineDossierCount": 11,
           "onlineServiceTotal": 64,
-          "channelOnlineSum": 1122,
+          "channelOnlineSum": 1128,
           "channelDirectSum": 0,
           "channelPostalSum": 0,
-          "channelTotalSum": 1122,
-          "onlineOnTimeSum": 1121,
+          "channelTotalSum": 1128,
+          "onlineOnTimeSum": 1127,
           "onlineOverdueSum": 1,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
@@ -1991,8 +1991,8 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 1122,
-              "denominator": 1122,
+              "numerator": 1128,
+              "denominator": 1128,
               "ratio": 100,
               "score": 6,
               "maxScore": 6,
@@ -2004,13 +2004,13 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 1121,
-              "denominator": 1122,
+              "numerator": 1127,
+              "denominator": 1128,
               "ratio": 99.91,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 1121,
+                "onTime": 1127,
                 "overdue": 1
               }
             }
@@ -2067,7 +2067,7 @@
           "ratio": 100,
           "totalPetitions": 23,
           "classifiedPetitions": 23,
-          "totalDossiers": 1122,
+          "totalDossiers": 1128,
           "averageScore": null,
           "metrics": [
             {
@@ -2082,8 +2082,8 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 1116,
-              "denominator": 1122,
+              "numerator": 1122,
+              "denominator": 1128,
               "ratio": 99.47,
               "score": 6,
               "maxScore": 6
@@ -2467,24 +2467,24 @@
       "departmentName": "Ban Quản lý Khu kinh tế - tỉnh Gia Lai",
       "departmentCode": "H21.02",
       "childGroup": "AGENCY",
-      "totalScore": 80.21,
-      "ratio": 93.27,
+      "totalScore": 80.31,
+      "ratio": 93.38,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 20.0,
         "ONLINE": 11.13,
-        "TTTT": 7.59,
-        "MDSH": 19.49,
+        "TTTT": 7.7,
+        "MDSH": 19.48,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 444,
-          "totalOnTime": 444,
+          "totalReceived": 451,
+          "totalOnTime": 451,
           "totalCompleted": null,
           "totalOverdue": 0,
-          "avgProcessingDays": 5.05,
+          "avgProcessingDays": 5.02,
           "ratio": 100,
           "score": 20.0,
           "maxScore": 20,
@@ -2496,14 +2496,14 @@
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 444,
-              "denominator": 444,
+              "numerator": 451,
+              "denominator": 451,
               "ratio": 100,
               "score": 20,
               "maxScore": 20,
               "breakdown": {
                 "overdue": 0,
-                "completed": 391
+                "completed": 399
               }
             }
           ]
@@ -2568,29 +2568,29 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 19.49,
+          "score": 19.48,
           "maxScore": 22,
-          "ratio": 88.59,
-          "resultDigitizedDossiers": 370,
-          "digitizedDossiers": 391,
-          "reusedDataDossiers": 424,
-          "syncedStorageDossiers": 220,
-          "citizenConnectedDossiers": 444,
+          "ratio": 88.55,
+          "resultDigitizedDossiers": 378,
+          "digitizedDossiers": 399,
+          "reusedDataDossiers": 433,
+          "syncedStorageDossiers": 222,
+          "citizenConnectedDossiers": 451,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 370,
-              "denominator": 391,
-              "ratio": 94.63,
+              "numerator": 378,
+              "denominator": 399,
+              "ratio": 94.74,
               "score": 5.68,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 391,
-              "denominator": 391,
+              "numerator": 399,
+              "denominator": 399,
               "ratio": 100,
               "score": 4,
               "maxScore": 4
@@ -2598,26 +2598,26 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 424,
-              "denominator": 444,
-              "ratio": 95.5,
+              "numerator": 433,
+              "denominator": 451,
+              "ratio": 96.01,
               "score": 2,
               "maxScore": 2
             },
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 220,
-              "denominator": 444,
-              "ratio": 49.55,
-              "score": 1.98,
+              "numerator": 222,
+              "denominator": 451,
+              "ratio": 49.22,
+              "score": 1.97,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 444,
-              "denominator": 444,
+              "numerator": 451,
+              "denominator": 451,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -2653,16 +2653,16 @@
           "fullCount": 0,
           "onlineDossierCount": 50,
           "onlineServiceTotal": 64,
-          "channelOnlineSum": 443,
+          "channelOnlineSum": 450,
           "channelDirectSum": 1,
           "channelPostalSum": 0,
-          "channelTotalSum": 444,
-          "onlineOnTimeSum": 443,
+          "channelTotalSum": 451,
+          "onlineOnTimeSum": 450,
           "onlineOverdueSum": 0,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
             "onlineServiceHasDossierRatio": 78.12,
-            "dossierOnlineChannelRatio": 99.77,
+            "dossierOnlineChannelRatio": 99.78,
             "onlineDossierOnTimeRatio": 100.0
           },
           "metrics": [
@@ -2691,9 +2691,9 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 443,
-              "denominator": 444,
-              "ratio": 99.77,
+              "numerator": 450,
+              "denominator": 451,
+              "ratio": 99.78,
               "score": 6,
               "maxScore": 6,
               "breakdown": {
@@ -2704,30 +2704,30 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 443,
-              "denominator": 443,
+              "numerator": 450,
+              "denominator": 450,
               "ratio": 100,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 443,
+                "onTime": 450,
                 "overdue": 0
               }
             }
           ]
         },
         "TTTT_ThanhToanTrucTuyen": {
-          "score": 7.59,
+          "score": 7.7,
           "maxScore": 10,
-          "ratio": 75.9,
-          "totalDossierOnlinePaymentSuccess": 61,
-          "totalDossierFinancialObligation": 102,
+          "ratio": 77,
+          "totalDossierOnlinePaymentSuccess": 66,
+          "totalDossierFinancialObligation": 107,
           "totalDossierOnlineFormalityPaymentSuccess": 0,
           "totalFeeDossierFormalityDistinct": 0,
           "totalFeeDossierFormality": 0,
           "totalFeeFormality": 0,
           "subMetrics": {
-            "paymentDossierRatio": 59.8,
+            "paymentDossierRatio": 61.68,
             "paymentFormalityTransactionRatio": null,
             "paymentFormalityConfigRatio": null
           },
@@ -2735,10 +2735,10 @@
             {
               "code": "DOSSIER_ONLINE_PAYMENT",
               "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
-              "numerator": 61,
-              "denominator": 102,
-              "ratio": 59.8,
-              "score": 3.59,
+              "numerator": 66,
+              "denominator": 107,
+              "ratio": 61.68,
+              "score": 3.7,
               "maxScore": 6
             },
             {
@@ -2767,7 +2767,7 @@
           "ratio": 100,
           "totalPetitions": 1,
           "classifiedPetitions": 1,
-          "totalDossiers": 444,
+          "totalDossiers": 451,
           "averageScore": null,
           "metrics": [
             {
@@ -2782,8 +2782,8 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 444,
-              "denominator": 444,
+              "numerator": 451,
+              "denominator": 451,
               "ratio": 100,
               "score": 6,
               "maxScore": 6
@@ -2817,43 +2817,43 @@
       "departmentName": "Sở Xây dựng - tỉnh Gia Lai",
       "departmentCode": "H21.18",
       "childGroup": "AGENCY",
-      "totalScore": 77.93,
-      "ratio": 90.62,
+      "totalScore": 77.95,
+      "ratio": 90.64,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 19.24,
         "ONLINE": 9.8,
         "TTTT": 6.0,
-        "MDSH": 20.89,
+        "MDSH": 20.91,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 6273,
-          "totalOnTime": 6034,
+          "totalReceived": 6335,
+          "totalOnTime": 6094,
           "totalCompleted": null,
-          "totalOverdue": 239,
-          "avgProcessingDays": 3.75,
-          "ratio": 96.19,
+          "totalOverdue": 241,
+          "avgProcessingDays": 3.76,
+          "ratio": 96.2,
           "score": 19.24,
           "maxScore": 20,
           "subMetrics": {
-            "onTimeRatio": 96.19,
-            "overdueRatio": 3.81
+            "onTimeRatio": 96.2,
+            "overdueRatio": 3.8
           },
           "metrics": [
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 6034,
-              "denominator": 6273,
-              "ratio": 96.19,
+              "numerator": 6094,
+              "denominator": 6335,
+              "ratio": 96.2,
               "score": 19.24,
               "maxScore": 20,
               "breakdown": {
-                "overdue": 239,
-                "completed": 4580
+                "overdue": 241,
+                "completed": 4619
               }
             }
           ]
@@ -2918,29 +2918,29 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 20.89,
+          "score": 20.91,
           "maxScore": 22,
-          "ratio": 94.95,
-          "resultDigitizedDossiers": 4326,
-          "digitizedDossiers": 4580,
-          "reusedDataDossiers": 6247,
-          "syncedStorageDossiers": 5125,
-          "citizenConnectedDossiers": 6273,
+          "ratio": 95.05,
+          "resultDigitizedDossiers": 4369,
+          "digitizedDossiers": 4619,
+          "reusedDataDossiers": 6309,
+          "syncedStorageDossiers": 5187,
+          "citizenConnectedDossiers": 6335,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 4326,
-              "denominator": 4580,
-              "ratio": 94.45,
-              "score": 5.67,
+              "numerator": 4369,
+              "denominator": 4619,
+              "ratio": 94.59,
+              "score": 5.68,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 4580,
-              "denominator": 4580,
+              "numerator": 4619,
+              "denominator": 4619,
               "ratio": 100,
               "score": 4,
               "maxScore": 4
@@ -2948,8 +2948,8 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 6247,
-              "denominator": 6273,
+              "numerator": 6309,
+              "denominator": 6335,
               "ratio": 99.59,
               "score": 2,
               "maxScore": 2
@@ -2957,17 +2957,17 @@
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 5125,
-              "denominator": 6273,
-              "ratio": 81.7,
-              "score": 3.27,
+              "numerator": 5187,
+              "denominator": 6335,
+              "ratio": 81.88,
+              "score": 3.28,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 6273,
-              "denominator": 6273,
+              "numerator": 6335,
+              "denominator": 6335,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -3003,17 +3003,17 @@
           "fullCount": 0,
           "onlineDossierCount": 83,
           "onlineServiceTotal": 184,
-          "channelOnlineSum": 6273,
+          "channelOnlineSum": 6335,
           "channelDirectSum": 0,
           "channelPostalSum": 0,
-          "channelTotalSum": 6273,
-          "onlineOnTimeSum": 6034,
-          "onlineOverdueSum": 239,
+          "channelTotalSum": 6335,
+          "onlineOnTimeSum": 6094,
+          "onlineOverdueSum": 241,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
             "onlineServiceHasDossierRatio": 45.11,
             "dossierOnlineChannelRatio": 100.0,
-            "onlineDossierOnTimeRatio": 96.19
+            "onlineDossierOnTimeRatio": 96.2
           },
           "metrics": [
             {
@@ -3041,8 +3041,8 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 6273,
-              "denominator": 6273,
+              "numerator": 6335,
+              "denominator": 6335,
               "ratio": 100,
               "score": 6,
               "maxScore": 6,
@@ -3054,14 +3054,14 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 6034,
-              "denominator": 6273,
-              "ratio": 96.19,
+              "numerator": 6094,
+              "denominator": 6335,
+              "ratio": 96.2,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 6034,
-                "overdue": 239
+                "onTime": 6094,
+                "overdue": 241
               }
             }
           ]
@@ -3117,7 +3117,7 @@
           "ratio": 100,
           "totalPetitions": 40,
           "classifiedPetitions": 40,
-          "totalDossiers": 6273,
+          "totalDossiers": 6335,
           "averageScore": null,
           "metrics": [
             {
@@ -3132,9 +3132,9 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 6014,
-              "denominator": 6273,
-              "ratio": 95.87,
+              "numerator": 6074,
+              "denominator": 6335,
+              "ratio": 95.88,
               "score": 6,
               "maxScore": 6
             },
@@ -3167,21 +3167,21 @@
       "departmentName": "Sở Văn hóa, Thể thao và Du lịch - tỉnh Gia Lai",
       "departmentCode": "H21.17",
       "childGroup": "AGENCY",
-      "totalScore": 77.57,
-      "ratio": 90.2,
+      "totalScore": 77.62,
+      "ratio": 90.26,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 20.0,
         "ONLINE": 8.77,
-        "TTTT": 7.58,
-        "MDSH": 19.22,
+        "TTTT": 7.6,
+        "MDSH": 19.25,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 807,
-          "totalOnTime": 807,
+          "totalReceived": 814,
+          "totalOnTime": 814,
           "totalCompleted": null,
           "totalOverdue": 0,
           "avgProcessingDays": 2.18,
@@ -3196,14 +3196,14 @@
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 807,
-              "denominator": 807,
+              "numerator": 814,
+              "denominator": 814,
               "ratio": 100,
               "score": 20,
               "maxScore": 20,
               "breakdown": {
                 "overdue": 0,
-                "completed": 783
+                "completed": 795
               }
             }
           ]
@@ -3268,29 +3268,29 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 19.22,
+          "score": 19.25,
           "maxScore": 22,
-          "ratio": 87.36,
-          "resultDigitizedDossiers": 775,
-          "digitizedDossiers": 783,
-          "reusedDataDossiers": 807,
-          "syncedStorageDossiers": 274,
-          "citizenConnectedDossiers": 807,
+          "ratio": 87.5,
+          "resultDigitizedDossiers": 789,
+          "digitizedDossiers": 795,
+          "reusedDataDossiers": 814,
+          "syncedStorageDossiers": 281,
+          "citizenConnectedDossiers": 814,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 775,
-              "denominator": 783,
-              "ratio": 98.98,
-              "score": 5.94,
+              "numerator": 789,
+              "denominator": 795,
+              "ratio": 99.25,
+              "score": 5.95,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 783,
-              "denominator": 783,
+              "numerator": 795,
+              "denominator": 795,
               "ratio": 100,
               "score": 4,
               "maxScore": 4
@@ -3298,8 +3298,8 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 807,
-              "denominator": 807,
+              "numerator": 814,
+              "denominator": 814,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -3307,17 +3307,17 @@
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 274,
-              "denominator": 807,
-              "ratio": 33.95,
-              "score": 1.36,
+              "numerator": 281,
+              "denominator": 814,
+              "ratio": 34.52,
+              "score": 1.38,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 807,
-              "denominator": 807,
+              "numerator": 814,
+              "denominator": 814,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -3353,11 +3353,11 @@
           "fullCount": 0,
           "onlineDossierCount": 30,
           "onlineServiceTotal": 155,
-          "channelOnlineSum": 807,
+          "channelOnlineSum": 814,
           "channelDirectSum": 0,
           "channelPostalSum": 0,
-          "channelTotalSum": 807,
-          "onlineOnTimeSum": 807,
+          "channelTotalSum": 814,
+          "onlineOnTimeSum": 814,
           "onlineOverdueSum": 0,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
@@ -3391,8 +3391,8 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 807,
-              "denominator": 807,
+              "numerator": 814,
+              "denominator": 814,
               "ratio": 100,
               "score": 6,
               "maxScore": 6,
@@ -3404,30 +3404,30 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 807,
-              "denominator": 807,
+              "numerator": 814,
+              "denominator": 814,
               "ratio": 100,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 807,
+                "onTime": 814,
                 "overdue": 0
               }
             }
           ]
         },
         "TTTT_ThanhToanTrucTuyen": {
-          "score": 7.58,
+          "score": 7.6,
           "maxScore": 10,
-          "ratio": 75.8,
-          "totalDossierOnlinePaymentSuccess": 213,
-          "totalDossierFinancialObligation": 222,
+          "ratio": 76,
+          "totalDossierOnlinePaymentSuccess": 215,
+          "totalDossierFinancialObligation": 223,
           "totalDossierOnlineFormalityPaymentSuccess": 8,
           "totalFeeDossierFormalityDistinct": 22,
           "totalFeeDossierFormality": 8,
           "totalFeeFormality": 22,
           "subMetrics": {
-            "paymentDossierRatio": 95.95,
+            "paymentDossierRatio": 96.41,
             "paymentFormalityTransactionRatio": 36.36,
             "paymentFormalityConfigRatio": 36.36
           },
@@ -3435,10 +3435,10 @@
             {
               "code": "DOSSIER_ONLINE_PAYMENT",
               "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
-              "numerator": 213,
-              "denominator": 222,
-              "ratio": 95.95,
-              "score": 5.76,
+              "numerator": 215,
+              "denominator": 223,
+              "ratio": 96.41,
+              "score": 5.78,
               "maxScore": 6
             },
             {
@@ -3467,7 +3467,7 @@
           "ratio": 100,
           "totalPetitions": 1,
           "classifiedPetitions": 1,
-          "totalDossiers": 807,
+          "totalDossiers": 814,
           "averageScore": null,
           "metrics": [
             {
@@ -3482,8 +3482,8 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 807,
-              "denominator": 807,
+              "numerator": 814,
+              "denominator": 814,
               "ratio": 100,
               "score": 6,
               "maxScore": 6
@@ -3517,24 +3517,24 @@
       "departmentName": "Sở Nội vụ - tỉnh Gia Lai",
       "departmentCode": "H21.11",
       "childGroup": "AGENCY",
-      "totalScore": 75.39,
-      "ratio": 87.66,
+      "totalScore": 75.43,
+      "ratio": 87.71,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 20.0,
         "ONLINE": 8.74,
         "TTTT": 4.96,
-        "MDSH": 19.7,
+        "MDSH": 19.73,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 708,
-          "totalOnTime": 708,
+          "totalReceived": 733,
+          "totalOnTime": 733,
           "totalCompleted": null,
           "totalOverdue": 0,
-          "avgProcessingDays": 7.75,
+          "avgProcessingDays": 7.7,
           "ratio": 100,
           "score": 20.0,
           "maxScore": 20,
@@ -3546,14 +3546,14 @@
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 708,
-              "denominator": 708,
+              "numerator": 733,
+              "denominator": 733,
               "ratio": 100,
               "score": 20,
               "maxScore": 20,
               "breakdown": {
                 "overdue": 0,
-                "completed": 492
+                "completed": 493
               }
             }
           ]
@@ -3618,29 +3618,29 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 19.7,
+          "score": 19.73,
           "maxScore": 22,
-          "ratio": 89.55,
+          "ratio": 89.68,
           "resultDigitizedDossiers": 463,
-          "digitizedDossiers": 488,
-          "reusedDataDossiers": 618,
-          "syncedStorageDossiers": 459,
-          "citizenConnectedDossiers": 708,
+          "digitizedDossiers": 489,
+          "reusedDataDossiers": 686,
+          "syncedStorageDossiers": 484,
+          "citizenConnectedDossiers": 733,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
               "numerator": 463,
-              "denominator": 492,
-              "ratio": 94.11,
-              "score": 5.65,
+              "denominator": 493,
+              "ratio": 93.91,
+              "score": 5.63,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 488,
-              "denominator": 492,
+              "numerator": 489,
+              "denominator": 493,
               "ratio": 99.19,
               "score": 3.97,
               "maxScore": 4
@@ -3648,26 +3648,26 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 618,
-              "denominator": 708,
-              "ratio": 87.29,
+              "numerator": 686,
+              "denominator": 733,
+              "ratio": 93.59,
               "score": 2,
               "maxScore": 2
             },
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 459,
-              "denominator": 708,
-              "ratio": 64.83,
-              "score": 2.59,
+              "numerator": 484,
+              "denominator": 733,
+              "ratio": 66.03,
+              "score": 2.64,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 708,
-              "denominator": 708,
+              "numerator": 733,
+              "denominator": 733,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -3703,16 +3703,16 @@
           "fullCount": 0,
           "onlineDossierCount": 21,
           "onlineServiceTotal": 114,
-          "channelOnlineSum": 702,
-          "channelDirectSum": 6,
+          "channelOnlineSum": 726,
+          "channelDirectSum": 7,
           "channelPostalSum": 0,
-          "channelTotalSum": 708,
-          "onlineOnTimeSum": 702,
+          "channelTotalSum": 733,
+          "onlineOnTimeSum": 726,
           "onlineOverdueSum": 0,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
             "onlineServiceHasDossierRatio": 18.42,
-            "dossierOnlineChannelRatio": 99.15,
+            "dossierOnlineChannelRatio": 99.05,
             "onlineDossierOnTimeRatio": 100.0
           },
           "metrics": [
@@ -3741,26 +3741,26 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 702,
-              "denominator": 708,
-              "ratio": 99.15,
+              "numerator": 726,
+              "denominator": 733,
+              "ratio": 99.05,
               "score": 6,
               "maxScore": 6,
               "breakdown": {
-                "direct": 6,
+                "direct": 7,
                 "postal": 0
               }
             },
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 702,
-              "denominator": 702,
+              "numerator": 726,
+              "denominator": 726,
               "ratio": 100,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 702,
+                "onTime": 726,
                 "overdue": 0
               }
             }
@@ -3817,7 +3817,7 @@
           "ratio": 100,
           "totalPetitions": 3,
           "classifiedPetitions": 3,
-          "totalDossiers": 708,
+          "totalDossiers": 733,
           "averageScore": null,
           "metrics": [
             {
@@ -3832,9 +3832,9 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 705,
-              "denominator": 708,
-              "ratio": 99.58,
+              "numerator": 730,
+              "denominator": 733,
+              "ratio": 99.59,
               "score": 6,
               "maxScore": 6
             },
@@ -3859,7 +3859,7 @@
           ]
         }
       },
-      "rank": 96,
+      "rank": 95,
       "groupRank": 11
     },
     {
@@ -3867,43 +3867,43 @@
       "departmentName": "Sở Nông nghiệp và Môi trường - tỉnh Gia Lai",
       "departmentCode": "H21.24",
       "childGroup": "AGENCY",
-      "totalScore": 71.82,
-      "ratio": 83.51,
+      "totalScore": 71.79,
+      "ratio": 83.48,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
-        "TDGQ": 19.24,
+        "TDGQ": 19.19,
         "ONLINE": 9.67,
         "TTTT": 4.62,
-        "MDSH": 16.75,
+        "MDSH": 16.77,
         "MDHL": 17.54
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 171984,
-          "totalOnTime": 165471,
+          "totalReceived": 172829,
+          "totalOnTime": 165846,
           "totalCompleted": null,
-          "totalOverdue": 6513,
-          "avgProcessingDays": 9.04,
-          "ratio": 96.21,
-          "score": 19.24,
+          "totalOverdue": 6983,
+          "avgProcessingDays": 9.05,
+          "ratio": 95.96,
+          "score": 19.19,
           "maxScore": 20,
           "subMetrics": {
-            "onTimeRatio": 96.21,
-            "overdueRatio": 3.79
+            "onTimeRatio": 95.96,
+            "overdueRatio": 4.04
           },
           "metrics": [
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 165471,
-              "denominator": 171984,
-              "ratio": 96.21,
-              "score": 19.24,
+              "numerator": 165846,
+              "denominator": 172829,
+              "ratio": 95.96,
+              "score": 19.19,
               "maxScore": 20,
               "breakdown": {
-                "overdue": 6513,
-                "completed": 148581
+                "overdue": 6983,
+                "completed": 149371
               }
             }
           ]
@@ -3968,56 +3968,56 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 16.75,
+          "score": 16.77,
           "maxScore": 22,
-          "ratio": 76.14,
-          "resultDigitizedDossiers": 100814,
-          "digitizedDossiers": 145315,
-          "reusedDataDossiers": 151890,
-          "syncedStorageDossiers": 38539,
-          "citizenConnectedDossiers": 170555,
+          "ratio": 76.23,
+          "resultDigitizedDossiers": 101532,
+          "digitizedDossiers": 146101,
+          "reusedDataDossiers": 152735,
+          "syncedStorageDossiers": 39299,
+          "citizenConnectedDossiers": 171400,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 100814,
-              "denominator": 148581,
-              "ratio": 67.85,
-              "score": 4.07,
+              "numerator": 101532,
+              "denominator": 149371,
+              "ratio": 67.97,
+              "score": 4.08,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 145315,
-              "denominator": 148581,
-              "ratio": 97.8,
+              "numerator": 146101,
+              "denominator": 149371,
+              "ratio": 97.81,
               "score": 3.91,
               "maxScore": 4
             },
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 151890,
-              "denominator": 171984,
-              "ratio": 88.32,
+              "numerator": 152735,
+              "denominator": 172829,
+              "ratio": 88.37,
               "score": 2,
               "maxScore": 2
             },
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 38539,
-              "denominator": 171984,
-              "ratio": 22.41,
-              "score": 0.9,
+              "numerator": 39299,
+              "denominator": 172829,
+              "ratio": 22.74,
+              "score": 0.91,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 170555,
-              "denominator": 171984,
+              "numerator": 171400,
+              "denominator": 172829,
               "ratio": 99.17,
               "score": 1.98,
               "maxScore": 2
@@ -4053,17 +4053,17 @@
           "fullCount": 0,
           "onlineDossierCount": 137,
           "onlineServiceTotal": 329,
-          "channelOnlineSum": 167549,
-          "channelDirectSum": 4435,
+          "channelOnlineSum": 168386,
+          "channelDirectSum": 4443,
           "channelPostalSum": 0,
-          "channelTotalSum": 171984,
-          "onlineOnTimeSum": 161141,
-          "onlineOverdueSum": 6408,
+          "channelTotalSum": 172829,
+          "onlineOnTimeSum": 161513,
+          "onlineOverdueSum": 6873,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
             "onlineServiceHasDossierRatio": 41.64,
-            "dossierOnlineChannelRatio": 97.42,
-            "onlineDossierOnTimeRatio": 96.18
+            "dossierOnlineChannelRatio": 97.43,
+            "onlineDossierOnTimeRatio": 95.92
           },
           "metrics": [
             {
@@ -4091,27 +4091,27 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 167549,
-              "denominator": 171984,
-              "ratio": 97.42,
+              "numerator": 168386,
+              "denominator": 172829,
+              "ratio": 97.43,
               "score": 6,
               "maxScore": 6,
               "breakdown": {
-                "direct": 4435,
+                "direct": 4443,
                 "postal": 0
               }
             },
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 161141,
-              "denominator": 167549,
-              "ratio": 96.18,
+              "numerator": 161513,
+              "denominator": 168386,
+              "ratio": 95.92,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 161141,
-                "overdue": 6408
+                "onTime": 161513,
+                "overdue": 6873
               }
             }
           ]
@@ -4120,14 +4120,14 @@
           "score": 4.62,
           "maxScore": 10,
           "ratio": 46.2,
-          "totalDossierOnlinePaymentSuccess": 27732,
-          "totalDossierFinancialObligation": 54089,
+          "totalDossierOnlinePaymentSuccess": 27885,
+          "totalDossierFinancialObligation": 54363,
           "totalDossierOnlineFormalityPaymentSuccess": 8,
           "totalFeeDossierFormalityDistinct": 26,
           "totalFeeDossierFormality": 8,
           "totalFeeFormality": 26,
           "subMetrics": {
-            "paymentDossierRatio": 51.27,
+            "paymentDossierRatio": 51.29,
             "paymentFormalityTransactionRatio": 30.77,
             "paymentFormalityConfigRatio": 30.77
           },
@@ -4135,9 +4135,9 @@
             {
               "code": "DOSSIER_ONLINE_PAYMENT",
               "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
-              "numerator": 27732,
-              "denominator": 54089,
-              "ratio": 51.27,
+              "numerator": 27885,
+              "denominator": 54363,
+              "ratio": 51.29,
               "score": 3.08,
               "maxScore": 6
             },
@@ -4167,7 +4167,7 @@
           "ratio": 97.44,
           "totalPetitions": 65,
           "classifiedPetitions": 65,
-          "totalDossiers": 171984,
+          "totalDossiers": 172829,
           "averageScore": null,
           "metrics": [
             {
@@ -4182,9 +4182,9 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 165386,
-              "denominator": 171984,
-              "ratio": 96.16,
+              "numerator": 165761,
+              "denominator": 172829,
+              "ratio": 95.91,
               "score": 6,
               "maxScore": 6
             },
@@ -4217,43 +4217,43 @@
       "departmentName": "Sở Tài chính - tỉnh Gia Lai",
       "departmentCode": "H21.13",
       "childGroup": "AGENCY",
-      "totalScore": 71.57,
-      "ratio": 83.22,
+      "totalScore": 71.62,
+      "ratio": 83.28,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
-        "TDGQ": 19.22,
+        "TDGQ": 19.21,
         "ONLINE": 9.37,
         "TTTT": 0.0,
-        "MDSH": 21.03,
+        "MDSH": 21.04,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 3067,
-          "totalOnTime": 2948,
+          "totalReceived": 3234,
+          "totalOnTime": 3106,
           "totalCompleted": null,
-          "totalOverdue": 119,
-          "avgProcessingDays": 2.53,
-          "ratio": 96.12,
-          "score": 19.22,
+          "totalOverdue": 128,
+          "avgProcessingDays": 2.51,
+          "ratio": 96.04,
+          "score": 19.21,
           "maxScore": 20,
           "subMetrics": {
-            "onTimeRatio": 96.12,
-            "overdueRatio": 3.88
+            "onTimeRatio": 96.04,
+            "overdueRatio": 3.96
           },
           "metrics": [
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 2948,
-              "denominator": 3067,
-              "ratio": 96.12,
-              "score": 19.22,
+              "numerator": 3106,
+              "denominator": 3234,
+              "ratio": 96.04,
+              "score": 19.21,
               "maxScore": 20,
               "breakdown": {
-                "overdue": 119,
-                "completed": 2436
+                "overdue": 128,
+                "completed": 2586
               }
             }
           ]
@@ -4318,29 +4318,29 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 21.03,
+          "score": 21.04,
           "maxScore": 22,
-          "ratio": 95.59,
-          "resultDigitizedDossiers": 2302,
-          "digitizedDossiers": 2433,
-          "reusedDataDossiers": 2993,
-          "syncedStorageDossiers": 2673,
-          "citizenConnectedDossiers": 3057,
+          "ratio": 95.64,
+          "resultDigitizedDossiers": 2439,
+          "digitizedDossiers": 2583,
+          "reusedDataDossiers": 3160,
+          "syncedStorageDossiers": 2840,
+          "citizenConnectedDossiers": 3224,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 2302,
-              "denominator": 2436,
-              "ratio": 94.5,
-              "score": 5.67,
+              "numerator": 2439,
+              "denominator": 2586,
+              "ratio": 94.32,
+              "score": 5.66,
               "maxScore": 6
             },
             {
               "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
               "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 2433,
-              "denominator": 2436,
+              "numerator": 2583,
+              "denominator": 2586,
               "ratio": 99.88,
               "score": 4,
               "maxScore": 4
@@ -4348,27 +4348,27 @@
             {
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 2993,
-              "denominator": 3067,
-              "ratio": 97.59,
+              "numerator": 3160,
+              "denominator": 3234,
+              "ratio": 97.71,
               "score": 2,
               "maxScore": 2
             },
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 2673,
-              "denominator": 3067,
-              "ratio": 87.15,
-              "score": 3.49,
+              "numerator": 2840,
+              "denominator": 3234,
+              "ratio": 87.82,
+              "score": 3.51,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 3057,
-              "denominator": 3067,
-              "ratio": 99.67,
+              "numerator": 3224,
+              "denominator": 3234,
+              "ratio": 99.69,
               "score": 1.99,
               "maxScore": 2
             },
@@ -4403,17 +4403,17 @@
           "fullCount": 0,
           "onlineDossierCount": 25,
           "onlineServiceTotal": 73,
-          "channelOnlineSum": 2885,
+          "channelOnlineSum": 3052,
           "channelDirectSum": 182,
           "channelPostalSum": 0,
-          "channelTotalSum": 3067,
-          "onlineOnTimeSum": 2768,
-          "onlineOverdueSum": 117,
+          "channelTotalSum": 3234,
+          "onlineOnTimeSum": 2926,
+          "onlineOverdueSum": 126,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
             "onlineServiceHasDossierRatio": 34.25,
-            "dossierOnlineChannelRatio": 94.07,
-            "onlineDossierOnTimeRatio": 95.94
+            "dossierOnlineChannelRatio": 94.37,
+            "onlineDossierOnTimeRatio": 95.87
           },
           "metrics": [
             {
@@ -4441,9 +4441,9 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 2885,
-              "denominator": 3067,
-              "ratio": 94.07,
+              "numerator": 3052,
+              "denominator": 3234,
+              "ratio": 94.37,
               "score": 6,
               "maxScore": 6,
               "breakdown": {
@@ -4454,14 +4454,14 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 2768,
-              "denominator": 2885,
-              "ratio": 95.94,
+              "numerator": 2926,
+              "denominator": 3052,
+              "ratio": 95.87,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 2768,
-                "overdue": 117
+                "onTime": 2926,
+                "overdue": 126
               }
             }
           ]
@@ -4471,7 +4471,7 @@
           "maxScore": 10,
           "ratio": 0,
           "totalDossierOnlinePaymentSuccess": 0,
-          "totalDossierFinancialObligation": 2552,
+          "totalDossierFinancialObligation": 2714,
           "totalDossierOnlineFormalityPaymentSuccess": 0,
           "totalFeeDossierFormalityDistinct": 23,
           "totalFeeDossierFormality": 0,
@@ -4486,7 +4486,7 @@
               "code": "DOSSIER_ONLINE_PAYMENT",
               "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
               "numerator": 0,
-              "denominator": 2552,
+              "denominator": 2714,
               "ratio": 0,
               "score": 0,
               "maxScore": 6
@@ -4517,7 +4517,7 @@
           "ratio": 100,
           "totalPetitions": 3,
           "classifiedPetitions": 3,
-          "totalDossiers": 3067,
+          "totalDossiers": 3234,
           "averageScore": null,
           "metrics": [
             {
@@ -4532,9 +4532,9 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 2946,
-              "denominator": 3067,
-              "ratio": 96.05,
+              "numerator": 3104,
+              "denominator": 3234,
+              "ratio": 95.98,
               "score": 6,
               "maxScore": 6
             },
@@ -4567,21 +4567,21 @@
       "departmentName": "Sở Ngoại vụ - tỉnh Gia Lai",
       "departmentCode": "H21.26",
       "childGroup": "AGENCY",
-      "totalScore": 68.01,
-      "ratio": 79.08,
+      "totalScore": 67.96,
+      "ratio": 79.02,
       "scoreDelta": null,
       "groupScores": {
         "CKMB": 6.0,
         "TDGQ": 20.0,
         "ONLINE": 9.09,
         "TTTT": 4.0,
-        "MDSH": 12.92,
+        "MDSH": 12.87,
         "MDHL": 18.0
       },
       "componentIndicators": {
         "TDGQ_TienDoGiaiQuyet": {
-          "totalReceived": 30,
-          "totalOnTime": 30,
+          "totalReceived": 31,
+          "totalOnTime": 31,
           "totalCompleted": null,
           "totalOverdue": 0,
           "avgProcessingDays": 18.3,
@@ -4596,8 +4596,8 @@
             {
               "code": "ON_TIME_AHEAD_OF_SCHEDULE",
               "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 30,
-              "denominator": 30,
+              "numerator": 31,
+              "denominator": 31,
               "ratio": 100,
               "score": 20,
               "maxScore": 20,
@@ -4668,14 +4668,14 @@
           ]
         },
         "MDSH_SoHoaHoSo": {
-          "score": 12.92,
+          "score": 12.87,
           "maxScore": 22,
-          "ratio": 58.73,
+          "ratio": 58.5,
           "resultDigitizedDossiers": 4,
           "digitizedDossiers": 18,
           "reusedDataDossiers": 11,
           "syncedStorageDossiers": 5,
-          "citizenConnectedDossiers": 30,
+          "citizenConnectedDossiers": 31,
           "metrics": [
             {
               "code": "ORIGINAL_RESULT_AVAILABLE",
@@ -4699,25 +4699,25 @@
               "code": "REUSED_DIGITIZED_DATA",
               "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
               "numerator": 11,
-              "denominator": 30,
-              "ratio": 36.67,
-              "score": 0.92,
+              "denominator": 31,
+              "ratio": 35.48,
+              "score": 0.89,
               "maxScore": 2
             },
             {
               "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
               "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
               "numerator": 5,
-              "denominator": 30,
-              "ratio": 16.67,
-              "score": 0.67,
+              "denominator": 31,
+              "ratio": 16.13,
+              "score": 0.65,
               "maxScore": 4
             },
             {
               "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
               "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 30,
-              "denominator": 30,
+              "numerator": 31,
+              "denominator": 31,
               "ratio": 100,
               "score": 2,
               "maxScore": 2
@@ -4753,11 +4753,11 @@
           "fullCount": 0,
           "onlineDossierCount": 3,
           "onlineServiceTotal": 11,
-          "channelOnlineSum": 30,
+          "channelOnlineSum": 31,
           "channelDirectSum": 0,
           "channelPostalSum": 0,
-          "channelTotalSum": 30,
-          "onlineOnTimeSum": 30,
+          "channelTotalSum": 31,
+          "onlineOnTimeSum": 31,
           "onlineOverdueSum": 0,
           "subMetrics": {
             "formalityOnlineProvisionRatio": null,
@@ -4791,8 +4791,8 @@
             {
               "code": "DOSSIER_ONLINE_CHANNEL",
               "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 30,
-              "denominator": 30,
+              "numerator": 31,
+              "denominator": 31,
               "ratio": 100,
               "score": 6,
               "maxScore": 6,
@@ -4804,13 +4804,13 @@
             {
               "code": "ONLINE_DOSSIER_RESULT",
               "name": "Kết quả xử lý hồ sơ nộp trực tuyến",
-              "numerator": 30,
-              "denominator": 30,
+              "numerator": 31,
+              "denominator": 31,
               "ratio": 100,
               "score": null,
               "maxScore": 0,
               "breakdown": {
-                "onTime": 30,
+                "onTime": 31,
                 "overdue": 0
               }
             }
@@ -4867,7 +4867,7 @@
           "ratio": 100,
           "totalPetitions": 0,
           "classifiedPetitions": 0,
-          "totalDossiers": 30,
+          "totalDossiers": 31,
           "averageScore": null,
           "metrics": [
             {
@@ -4882,8 +4882,8 @@
             {
               "code": "DOSSIER_RECEIVING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 30,
-              "denominator": 30,
+              "numerator": 31,
+              "denominator": 31,
               "ratio": 100,
               "score": 6,
               "maxScore": 6
