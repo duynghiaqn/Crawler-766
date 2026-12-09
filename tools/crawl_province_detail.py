@@ -57,13 +57,14 @@ if hasattr(sys.stderr, "reconfigure"):
 # Set sensible default socket timeout to prevent OS-level indefinite TCP hanging
 socket.setdefaulttimeout(120)
 
+try:
+    from tools.ssl_utils import ResilientCookieOpener
+except ImportError:
+    from ssl_utils import ResilientCookieOpener
+
 # Global Session, CookieJar and SSL context for connection reuse & anti-WAF
 COOKIE_JAR = http.cookiejar.CookieJar()
-SSL_CONTEXT = ssl.create_default_context()
-OPENER = urllib.request.build_opener(
-    urllib.request.HTTPCookieProcessor(COOKIE_JAR),
-    urllib.request.HTTPSHandler(context=SSL_CONTEXT),
-)
+OPENER = ResilientCookieOpener(COOKIE_JAR)
 _SESSION_WARMED_UP = False
 _SESSION_LOCK = threading.Lock()
 

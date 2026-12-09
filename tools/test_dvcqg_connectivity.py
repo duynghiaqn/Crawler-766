@@ -16,6 +16,11 @@ import time
 import urllib.error
 import urllib.request
 
+try:
+    from tools.ssl_utils import urlopen_resilient
+except ImportError:
+    from ssl_utils import urlopen_resilient
+
 HOST = "dichvucong.gov.vn"
 URL = "https://dichvucong.gov.vn/"
 
@@ -152,9 +157,13 @@ def main() -> int:
         headers=headers,
     )
     try:
-        with urllib.request.urlopen(request, timeout=args.timeout, context=ssl.create_default_context()) as response:
+        resp, ssl_mode = urlopen_resilient(request, timeout=args.timeout, warn_unverified=False)
+        with resp as response:
             sample = response.read(256)
-            print(f"HTTPS OK | status={response.status} | content-type={response.headers.get('Content-Type','')} | bytes-read={len(sample)}")
+            print(
+                f"HTTPS OK | status={response.status} | ssl={ssl_mode} "
+                f"| content-type={response.headers.get('Content-Type','')} | bytes-read={len(sample)}"
+            )
     except urllib.error.HTTPError as exc:
         print(f"HTTPS REACHED HOST | HTTP {exc.code} | content-type={exc.headers.get('Content-Type','')}")
     except urllib.error.URLError as exc:

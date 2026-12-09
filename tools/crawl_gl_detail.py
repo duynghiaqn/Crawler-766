@@ -41,6 +41,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+try:
+    from tools.ssl_utils import urlopen_resilient
+except ImportError:
+    from ssl_utils import urlopen_resilient
+
 # Ensure UTF-8 encoding for console output on Windows / non-UTF-8 terminals
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -240,7 +245,8 @@ def fetch_dvc_endpoint(
         headers = get_random_headers()
         request = urllib.request.Request(url, data=body, method="POST", headers=headers)
         try:
-            with urllib.request.urlopen(request, timeout=timeout) as response:
+            resp, _ = urlopen_resilient(request, timeout=timeout)
+            with resp as response:
                 status = response.status
                 raw_text = decode_response_content(response)
                 parsed = json.loads(raw_text)
